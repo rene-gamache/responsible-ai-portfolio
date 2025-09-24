@@ -1,0 +1,9 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+fairlearn
+aequitas
+shap
+lime
+jupyter
